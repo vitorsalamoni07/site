@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tech News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📰 Tech News</h1>
+  <nav>
+    <button onclick="filtrar('todas')">Início</button>
+    <button onclick="filtrar('tecnologia')">Tecnologia</button>
+    <button onclick="filtrar('ia')">IA</button>
+  </nav>
+</header>
+
+<section class="admin">
+  <input id="tituloInput" placeholder="Título">
+  <input id="categoriaInput" placeholder="Categoria">
+  <input id="imagemInput" placeholder="URL da imagem">
+  <textarea id="conteudoInput" placeholder="Conteúdo"></textarea>
+  <button onclick="adicionarNoticia()">Publicar</button>
+</section>
+
+<main id="grid" class="grid"></main>
+
+<section id="pagina" class="pagina hidden">
+  <button onclick="voltar()">⬅ Voltar</button>
+  <h2 id="titulo"></h2>
+  <p id="data"></p>
+  <img id="imagem">
+  <p id="conteudo"></p>
+
+  <h3>💬 Comentários</h3>
+  <input id="comentarioInput">
+  <button onclick="comentar()">Enviar</button>
+  <ul id="comentarios"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

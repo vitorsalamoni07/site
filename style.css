@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f1f1f1;
+  }
+  
+  header {
+    background: #c4170c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  nav button {
+    margin: 5px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .admin {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+  }
+  
+  .admin input, .admin textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+  
+  .pagina {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  #comentarios li {
+    background: #eee;
+    margin: 5px;
+    padding: 5px;
+  }
